@@ -1,5 +1,5 @@
 [project]
-name = "couchbase-mcp-server"
+name = "iflow-mcp_couchbase-mcp-server"
 version = "0.5.0"
 description = "Couchbase MCP Server - The Developer Data Platform for Critical Applications in Our AI World"
 readme = "README.md"
